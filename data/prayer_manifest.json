@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "2026-11-15T08:02:12Z",
-  "size": 2433811,
-  "sha256": "f27cf94e45b2dc27adce757f86630e5e406cdfba6e3d0a3eda26d6075fd1737f",
-  "firstDay": "2026-10-16",
+  "version": "2026-12-01T17:35:36Z",
+  "size": 2346230,
+  "sha256": "abc852ca97a84a6d7f9ca4935307555574798522c67198fa9e4aaae8b73cf795",
+  "firstDay": "2026-11-01",
   "lastDay": "2027-12-31",
   "districts": 889
 }
