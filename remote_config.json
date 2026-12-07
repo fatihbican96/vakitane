@@ -1,9 +1,14 @@
 {
   "announcement": {
-    "enabled": false,
-    "text": "",
-    "until": "2026-12-31T23:59:00",
-    "url": null
+    "enabled": true,
+    "id": "destek-2026-12",
+    "text": "Vakitane'yi reklamsız kullanın, gelişimine destek olun",
+    "text_en": "Go ad-free and support Vakitane",
+    "text_ar": "استخدم وقتانه بلا إعلانات وادعم تطويره",
+    "until": "2027-01-31T23:59:00",
+    "url": "vakitane://pro",
+    "audience": "free",
+    "repeat_days": 2
   },
   "ads": {
     "bannerEnabled": true,
@@ -11,7 +16,7 @@
   },
   "dailyExtra": [],
   "latestVersion": {
-    "android": "1.8.1",
-    "ios": "1.8.1"
+    "android": "1.8.2",
+    "ios": "1.8.2"
   }
 }
